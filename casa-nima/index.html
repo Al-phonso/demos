@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Casa Nima penthouse</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Belleza&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c2230);--ink:light-dark(#12303d,#eaf3f4);--soft:light-dark(#48626c,#a9c0c7);--line:light-dark(#c9d8dc,#2b4a59);--sea:#0d4557;--pink:#c2185b;--pale:light-dark(#fbe3e4,#3a2036)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Belleza,Optima,Candara,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,68px);max-width:13em}h2{font-size:clamp(32px,4vw,48px)}h3{font-size:26px}
+p{margin:0;max-width:60ch}a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.band{padding:clamp(56px,8vw,112px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+.note{background:var(--sea);color:#fff;font-size:14px;padding:9px max(5vw,20px)}.note p{max-width:none}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:0;border-radius:4px;background:var(--pink);color:#fff;font:600 16px Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#9f1049}
+/* hero */
+.hero{position:relative;height:clamp(600px,80vh,820px);overflow:hidden;color:#fff;background:var(--a);transition:background-color .9s}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;padding:22px max(5vw,20px) 0;max-width:none}
+nav{display:flex;align-items:center;gap:28px;margin-bottom:clamp(32px,6vh,64px)}
+nav b{font:400 26px Belleza,Optima,sans-serif;margin-right:auto}
+nav a:not(.btn){text-decoration:none;padding:10px 0}nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:5px}
+.hero p{margin:18px 0 0;max-width:42ch;font-size:18px}
+svg .t,svg stop{transition:fill .9s,stop-color .9s,transform .9s,opacity .9s}
+/* light by time of day */
+.hero{--a:#38336f;--b:#d9577f;--c:#ffbf86;--w1:#e58a86;--w2:#27506f;--r1:#4a3157;--r2:#8d4a66;--deck:#6d4a5e;--deck2:#54384f;--leaf:#2f4b4c;--pool:#c8748b;--sx:0px;--sy:0px;--sun:#fff0c9;--st:0;--lamp:.85}
+.hero[data-t=dawn]{--a:#2f6485;--b:#8fb0c0;--c:#ffd9c0;--w1:#c9d6d8;--w2:#2a6d84;--r1:#5b5f74;--r2:#a58589;--deck:#b9a39d;--deck2:#927f80;--leaf:#3f6d5f;--pool:#8fc0c8;--sx:-240px;--sy:-10px;--sun:#fff6df;--lamp:0}
+.hero[data-t=morning]{--a:#125f8f;--b:#4c9fc4;--c:#cdebf0;--w1:#4fb9c4;--w2:#0a5f7d;--r1:#8a6a57;--r2:#d9b593;--deck:#e9dccb;--deck2:#c9b8a4;--leaf:#3f7d58;--pool:#5fc9d0;--sx:30px;--sy:-120px;--sun:#fffbe8;--lamp:0}
+.hero[data-t=noon]{--a:#0f5c93;--b:#3d97cb;--c:#bfe6f5;--w1:#35aebf;--w2:#08577a;--r1:#94705a;--r2:#e6c5a1;--deck:#f3e8d9;--deck2:#d6c5b0;--leaf:#46885c;--pool:#4ec4d0;--sx:190px;--sy:-185px;--sun:#fffdf0;--lamp:0}
+.hero[data-t=night]{--a:#081233;--b:#142a57;--c:#345a86;--w1:#2d5379;--w2:#071c33;--r1:#0c1730;--r2:#1d3253;--deck:#2b2f4a;--deck2:#1d2138;--leaf:#12282f;--pool:#2f8296;--sx:130px;--sy:-170px;--sun:#eef2ff;--st:1;--lamp:1}
+.day{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--sea);color:#fff}
+.day button{all:unset;box-sizing:border-box;cursor:pointer;padding:22px 20px 26px;border-top:5px solid transparent}
+.day button:hover{background:#13566b}.day button[aria-pressed=true]{background:#fff;color:#12303d;border-color:var(--pink)}
+.day button:focus-visible{outline:3px solid #fff;outline-offset:-6px}
+.day button[aria-pressed=true]:focus-visible{outline-color:var(--pink)}
+.day span{display:block;font-size:15px}.day strong{display:block;font:400 23px/1.15 Belleza,Optima,sans-serif;margin:2px 0 8px}.day em{display:block;font-style:normal;font-size:15px;line-height:1.45}
+/* sections */
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px 7vw;align-items:start}
+.two p+p{margin-top:16px}
+.rooms{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;margin-top:56px}
+figure{margin:0}.rooms svg{display:block;width:100%;height:clamp(240px,30vw,400px)}figcaption{padding-top:10px;color:var(--soft);font-size:15px}
+.inc{background:var(--pale)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 5vw;margin-top:48px}
+ul{list-style:none;margin:16px 0 0;padding:0}li{padding:11px 0;border-top:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}
+.year{margin-top:44px;display:grid;gap:22px}
+.row{display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px;align-items:center}
+.row small{display:block;color:var(--soft);font-size:14px}
+.bar{display:grid;grid-template-columns:repeat(24,1fr);height:34px;background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.bar i{background:light-dark(#0d4557,#56b3bf)}
+.mon{display:grid;grid-template-columns:repeat(12,1fr);font-size:14px;color:var(--soft)}
+.fine{font-size:15px;color:var(--soft);margin-top:24px}
+.ask{background:var(--sea);color:#fff}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}.full{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid #86a7b2;border-radius:4px;background:#fff;color:#12303d;color-scheme:light;font:16px Figtree,system-ui,sans-serif}
+.ask :focus-visible{outline-color:#ff9fc0}
+footer{padding:28px max(5vw,20px);font-size:15px;color:var(--soft)}
+@media(max-width:900px){.day{grid-template-columns:1fr}.day button{padding:12px 20px;border-top:0;border-left:5px solid transparent;display:grid;grid-template-columns:86px 1fr;column-gap:12px}.day span{grid-row:1/3;padding-top:3px}.day strong{margin:0;font-size:21px}.hero{height:640px}.hero>svg{top:auto;bottom:0;height:440px}.two,.cols{grid-template-columns:minmax(0,1fr)}.rooms{grid-template-columns:1fr 1fr}.rooms figure:first-child{grid-column:1/-1}}
+@media(max-width:640px){nav a:not(.btn){display:none}.row{grid-template-columns:1fr;gap:6px}.mon span:nth-child(even){visibility:hidden}form{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div class="note"><p>Website concept for discussion. Drawings stand in for photography, and the activities shown are samples.</p></div>
+
+<header class="hero" id="hero" data-t="sunset">
+<svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of a terrace with a plunge pool and lounger, looking over the sea to the rock arch at Land's End">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="var(--a)"/><stop offset=".42" stop-color="var(--a)"/><stop offset=".78" stop-color="var(--b)"/><stop offset="1" stop-color="var(--c)"/></linearGradient>
+<linearGradient id="wat" x2="0" y2="1"><stop stop-color="var(--w1)"/><stop offset="1" stop-color="var(--w2)"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="var(--sun)" stop-opacity=".75"/><stop offset="1" stop-color="var(--sun)" stop-opacity="0"/></radialGradient>
+<clipPath id="sk"><path d="M0 0H1600V600H0z"/></clipPath>
+</defs>
+<path d="M0 0H1600V600H0z" fill="url(#sky)"/>
+<g id="stars" class="t" fill="#fff" style="opacity:var(--st)"></g>
+<g clip-path="url(#sk)"><g class="t" style="transform:translate(var(--sx),var(--sy))"><circle cx="790" cy="560" r="230" fill="url(#glow)"/><circle class="t" cx="790" cy="560" r="46" fill="var(--sun)"/></g></g>
+<path d="M0 600H1600V900H0z" fill="url(#wat)"/>
+<g id="glint" stroke="var(--sun)" stroke-linecap="round" stroke-width="3" opacity=".55"></g>
+<!-- Land's End: stacks, arch, ridge -->
+<path class="t" fill="var(--r1)" d="M842 604c4-22 8-40 20-52 9 6 14 28 22 52zM905 604c2-34 8-66 24-88 10-9 22-4 30-14 14-16 30-8 40-20 20-22 38-30 58-52 18-14 30 2 48-16 26-24 50-34 78-66 22-20 40-4 62-20 38-28 70-52 112-50 40 4 100-20 250-34V604H1016c0-34-6-62-26-66-20 2-28 32-30 66z"/>
+<path class="t" fill="var(--r2)" d="M905 604c2-34 8-66 24-88 10-9 22-4 30-14-14 24-26 60-28 102zM1057 430c-6 40-22 66-20 104 4 24-6 46-10 70h-11c0-34-6-62-18-64 6-30 0-44 1-58 20-22 38-30 58-52zM1183 348c-10 44-40 70-44 120-4 40-26 70-30 136h-28c6-60 24-84 26-130 2-30 0-44-2-60 26-24 50-34 78-66zM1357 278c-18 50-60 80-66 140-6 60-40 90-52 186h-34c10-90 36-116 44-170 6-50 0-80-4-106 38-28 70-52 112-50z"/>
+<path class="t" fill="var(--r1)" opacity=".28" d="M842 604h758v22c-200 14-420 8-560 2-90-4-160-10-198-24z"/>
+<!-- panga -->
+<g transform="translate(610 640)"><path fill="#fff" d="M0 0h84l14-9c-4 14-10 24-20 26H12z"/><path fill="var(--pink)" d="M3 5h89l-3 5H7z"/><path d="M22-24h40v3H22zM27-22v22M57-22v22" stroke="#fff" stroke-width="2" fill="#fff"/></g>
+<!-- terrace -->
+<path class="t" fill="var(--deck2)" d="M0 772H1600V900H0z"/><path class="t" fill="var(--deck)" d="M0 772H1600V792H0z"/>
+<path class="t" fill="var(--deck)" d="M0 846H1600V900H0z"/>
+<path class="t" fill="var(--pool)" d="M0 780H700l70 76H0z"/><path fill="#fff" opacity=".45" d="M0 780H700l5 5H0zM90 812h150v4H90zM330 828h190v4H330zM470 800h110v4H470z"/>
+<!-- lounger -->
+<path fill="#1c2d38" opacity=".22" d="M850 868h330l24 14H880z"/>
+<path fill="#fff" d="M862 826h190l84-72c8-6 20 4 12 12l-80 80H862c-14 0-14-20 0-20z"/><path fill="var(--pink)" d="M1088 796l44-38c8-6 20 4 12 12l-40 40z"/><path stroke="#7b5236" stroke-width="8" stroke-linecap="round" d="M884 848v24M1050 848v24"/>
+<!-- lantern -->
+<g transform="translate(800 822)"><circle class="t" r="70" cy="14" fill="url(#glow)" style="opacity:var(--lamp)"/><path fill="#2b2430" d="M-15-10h30v48h-30z"/><path fill="#ffdf9e" d="M-9-3H9v33H-9z"/></g>
+<!-- agave -->
+<g transform="translate(1330 850)"><g class="t" fill="var(--leaf)"><path d="M0 0C-20-70-70-110-128-120-90-84-56-40-26 0zM0 0C-10-90-40-150-72-186-60-120-40-60-20 0zM-14 0C-22-100-6-170 6-214 24-150 26-70 16 0zM0 0C14-90 46-146 82-178 70-116 48-56 24 0zM0 0C22-66 74-102 132-108 92-76 58-36 28 0z"/></g><path fill="#fff" d="M-62-8H62L46 50H-46z"/><path fill="#1c2d38" opacity=".16" d="M20-8h42L46 50H12z"/></g>
+<!-- bougainvillea -->
+<path d="M1600 40c-90 20-120 90-180 96-60 4-70 50-110 58M1600 110c-60 30-80 80-130 110" fill="none" stroke="#4a3a35" stroke-width="7"/><g id="bloom"></g>
+</svg>
+<div class="in">
+<nav aria-label="Main"><b>Casa Nima</b><a href="#stay">The penthouse</a><a href="#included">What's included</a><a href="#seasons">When to come</a><a class="btn" href="#inquire">Plan your stay</a></nav>
+<h1>One penthouse, one group, and a week planned around you</h1>
+<p>Days on the water and in the desert. Evenings with a chef on your own terrace in Cabo San Lucas.</p>
+</div></header>
+<div class="day" id="day" role="group" aria-label="A sample day. Choose a time to change the view."></div>
+
+<main>
+<section class="band" id="stay"><div class="in"><div class="two"><h2>You have the top floor to yourselves</h2>
+<div><p>We host one group at a time. Before you arrive, we talk with you about how you like to travel: how early you get up, what you eat, how hard you want to push and how much you want to rest.</p><p>Then we plan the week with you. Your driver, guide, chef and therapist are booked before you land, and one person looks after all of it while you're here.</p></div></div>
+<div class="rooms">
+<figure><svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#8fd0da" d="M0 0h800v400H0z"/><path fill="#1f8096" d="M0 180h800v220H0z"/><path fill="#d9b593" d="M560 184c30-70 90-60 120-100 40-30 80-20 120-50v150z"/><path fill="#f6ece0" d="M0 290h800v110H0zM0 0h800v34H0zM70 34h26v256H70zM704 34h26v256h-26z"/><path fill="#d8c6b1" d="M0 34h800v8H0zM96 42h8v248h-8zM730 42h8v248h-8z"/><path fill="#7b5236" d="M250 250h310v14H250zM280 264h12v76h-12zM518 264h12v76h-12z"/><path fill="#c2185b" d="M190 270h50v14h-50zM570 270h50v14h-50z"/><path stroke="#7b5236" stroke-width="7" d="M194 284v56M236 284v56M574 284v56M616 284v56M194 270v-50M616 270v-50"/><path fill="#fff" d="M330 238h44l-8 12h-28zM430 238h44l-8 12h-28z"/><path fill="#3f7d58" d="M394 214c-14 6-14 22-2 36h18c12-14 10-30-4-36z"/></svg><figcaption>The terrace, set for lunch</figcaption></figure>
+<figure><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#f3c6c4" d="M0 0h400v400H0z"/><path fill="#fff" d="M60 50h150v170H60z"/><path fill="#6fbccb" d="M70 60h130v150H70z"/><path fill="#1f8096" d="M70 140h130v70H70z"/><path fill="#7b5236" d="M150 180h250v90H150z"/><path fill="#fff" d="M130 250h270v80H130z"/><path fill="#0d4557" d="M130 280h270v60H130z"/><path fill="#fff" d="M250 222h110c12 0 12 40 0 40H250c-12 0-12-40 0-40z"/><path fill="#cfa29f" d="M0 350h400v50H0z"/></svg><figcaption>A bedroom facing the sea</figcaption></figure>
+<figure><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#0d4557" d="M0 0h400v400H0z"/><path fill="#13566b" d="M0 0h400v150H0z"/><path fill="#fff" d="M30 230h340v24H30z"/><path fill="#7b5236" d="M46 254h308v146H46z"/><path fill="#ffdf9e" d="M110 80l30 40H80zM290 80l30 40h-60z"/><path stroke="#fff" stroke-width="3" d="M110 0v80M290 0v80"/><path fill="#c2185b" d="M170 196h70c0 24-14 34-35 34s-35-10-35-34z"/><circle cx="190" cy="190" r="13" fill="#7fb257"/><circle cx="214" cy="188" r="14" fill="#a4cf6b"/><path fill="#9fd6dc" d="M290 170h20v14c10 6 12 14 12 46h-44c0-32 2-40 12-46z"/></svg><figcaption>The kitchen your chef cooks in</figcaption></figure>
+</div></div></section>
+
+<section class="band inc" id="included"><div class="in"><div class="two"><h2>What's included</h2><p>One price covers the penthouse and the plan we make together. Do as much or as little of it as you like, and change your mind when you're here.</p></div>
+<div class="cols">
+<div><h3>Adventure</h3><ul><li>A private boat to the Arch and Santa María Bay</li><li>Surf coaching, matched to your level</li><li>A guided desert and canyon hike</li><li>Snorkeling or diving with a guide</li></ul></div>
+<div><h3>Wellness</h3><ul><li>Yoga or mobility on the terrace</li><li>Personal training sessions</li><li>Massage at the penthouse</li><li>Guided breathwork and cold plunge</li></ul></div>
+<div><h3>At home</h3><ul><li>A private chef, with menus built around you</li><li>Airport pickup and a driver</li><li>A stocked kitchen when you arrive</li><li>Daily housekeeping and one host to call</li></ul></div>
+</div></div></section>
+
+<section class="band" id="seasons"><div class="in"><div class="two"><h2>Come for the season you want</h2><p>Every month here is good for something. If there's one thing you don't want to miss, choose your dates around it.</p></div>
+<div class="year" id="year"></div><p class="fine">Seasons are approximate and change from year to year. We'll confirm with local guides before you book.</p></div></section>
+
+<section class="band ask" id="inquire"><div class="in two"><div><h2>Tell us about your trip</h2><p style="margin-top:18px">Share your dates and what you have in mind. We'll arrange a call, then send you a plan and a price.</p></div>
+<form id="form"><label>Name<input id="name" autocomplete="name" required></label><label>Email<input id="email" type="email" autocomplete="email" required></label>
+<label>When would you like to come?<select id="when"><option>I'm flexible</option><option>January to March</option><option>April to June</option><option>July to September</option><option>October to December</option></select></label>
+<label>How many of you?<input id="guests" type="number" min="1" value="2"></label>
+<label class="full">What would make this trip worth it?<textarea id="trip" rows="4"></textarea></label>
+<div class="full"><button class="btn">Send inquiry</button><p id="sent" role="status" style="margin-top:14px"></p></div></form></div></section>
+</main>
+<footer><div class="in">Casa Nima, Cabo San Lucas, Baja California Sur, Mexico</div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),hero=$('hero');
+const day=[['dawn','6:30 am','Yoga at first light','Start slowly on the terrace, with coffee after.'],['morning','9:00 am','Out on the water','A private boat to the Arch, then a swim.'],['noon','2:00 pm','Massage at home','Lunch first. Nothing else planned.'],['sunset','Sunset','Dinner on the terrace','Your chef cooks what came in that day.'],['night','9:30 pm','Breathwork and stars','A guided session by the pool, then sleep.']];
+$('day').innerHTML=day.map(d=>`<button type="button" data-t="${d[0]}" aria-pressed="${d[0]==='sunset'}"><span>${d[1]}</span><strong>${d[2]}</strong><em>${d[3]}</em></button>`).join('');
+$('day').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hero.dataset.t=b.dataset.t;for(const x of $('day').children)x.setAttribute('aria-pressed',x===b)});
+const r=n=>{const x=Math.sin(n*127.1)*43758.5453;return x-Math.floor(x)};
+$('stars').innerHTML=Array.from({length:90},(_,i)=>`<circle cx="${r(i)*1600|0}" cy="${r(i+200)*440|0}" r="${(1+r(i+400)*1.6).toFixed(1)}"/>`).join('');
+$('glint').innerHTML=Array.from({length:22},(_,i)=>{const w=14+r(i)*60,x=790+(r(i+50)-.5)*(60+i*9);return`<path d="M${x-w/2|0} ${608+i*7}h${w|0}"/>`}).join('');
+const c=['#c2185b','#e0407f','#9f1049','#f27ba6'];
+const v=[[1580,50],[1530,64],[1490,96],[1440,126],[1390,142],[1350,166],[1312,194],[1570,126],[1530,160],[1500,196],[1470,220]];
+$('bloom').innerHTML=v.flatMap(([x,y],j)=>Array.from({length:9},(_,i)=>`<circle cx="${x+(r(j*9+i)-.5)*76|0}" cy="${y+(r(j*9+i+90)-.5)*58|0}" r="${8+r(i+j)*10|0}" fill="${c[(i+j)%4]}"/>`)).join('');
+// spans are half-months: 1 = early January, 24 = late December
+const yr=[['Humpback whales','Mid-December to mid-April',[[1,7],[24,24]]],['Whale sharks, near La Paz','October to April',[[1,8],[19,24]]],['Summer surf','May to October',[[9,20]]],['Striped marlin','October to January',[[1,2],[19,24]]]];
+$('year').innerHTML='<div class="row"><span></span><div class="mon">'+'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ').map(m=>`<span>${m}</span>`).join('')+'</div></div>'+yr.map(y=>`<div class="row"><div>${y[0]}<small>${y[1]}</small></div><div class="bar">${y[2].map(([a,b])=>`<i style="grid-column:${a}/${b+1};grid-row:1"></i>`).join('')}</div></div>`).join('');
+$('form').addEventListener('submit',e=>{e.preventDefault();$('sent').textContent='This is a concept, so nothing was sent. On the real site, this would reach your inbox.'});
+}</script>
+</body></html>
